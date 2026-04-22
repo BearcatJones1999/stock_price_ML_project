@@ -260,4 +260,4 @@ python -m streamlit run dashboard.py
 
 ## Project Context
 
-Built as a final project for BANA7075 Machine Learning Design at the University of Cincinnati. The goal was to demonstrate a complete ML system — from raw data ingestion through live model serving — using real financial data and production-grade tooling (MLflow, FastAPI, Streamlit).
+Built as a final project for BANA7075 Machine Learning Design at the University of Cincinnati. The goal was to demonstrate a complete ML system from raw data ingestion through live model serving using real financial data and production-grade tooling (MLflow, FastAPI, Streamlit).
